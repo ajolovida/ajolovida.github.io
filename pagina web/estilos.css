@@ -1,0 +1,183 @@
+@font-face {
+  font-family: "AMORIA";
+  src: url("recursos/AMORIA.otf");
+
+}
+
+body {
+  margin: 0;
+}
+
+.contenedor-texto {
+  max-width: 1200px;   
+  margin: 0 auto;     
+  padding: 10px;      
+  text-align: justify;
+}
+
+header {
+background-color: #ffd8e3;
+background-size: cover; 
+background-position: center;
+height: 150px;
+display:  flex;
+justify-content: center;
+align-items: center;
+color: #2a2929; 
+padding: 0 20px;
+border-bottom-left-radius: 25px;
+border-bottom-right-radius: 25px;
+}
+
+.logo {
+height: 100px;
+width: auto;
+
+}
+
+header h1 {
+    font-size: 2.5em;
+    text-align: center;
+    font-family: "AMORIA", sans-serif;
+    color: #424040;
+    font-weight: 200;
+}
+
+body h2 {
+    font-size: 2.5em;
+    text-align: justify;
+    color: #424040;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 90;
+    box-sizing: border-box;
+}
+
+.Grafica {
+height: 500px;
+width: auto;
+}
+
+
+body h3 {
+  font-family: serif;
+  font-weight: 200;
+   font-size: 1.5em;
+   color: #424040;
+   text-align: justify;
+   padding: 10px;
+   width: 95%;
+   border: 3px pink;
+   box-sizing: border-box;
+}
+
+body h4 {
+  font-family: georgia;
+  font-weight: 200;
+   font-size: 1.9em;
+   color: #424040;
+   text-align: justify;
+   padding: 10px;
+   width: 95%;
+   border: 3px pink;
+   box-sizing: border-box;
+}
+
+.contenedor-img {
+  display: flex;
+  width: 1000px;
+  height: 330px;
+}
+
+section img {
+  width: 250px;
+  flex-grow: 1;
+  object-fit: contain;
+  opacity: .9;
+  transition: .5s ease;
+}
+
+section img:hover {
+  cursor: crosshair;
+  width: 400px;
+  opacity: 3;
+  filter: contrast(120%);
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.menu-btn img {
+  width: 55px;
+  height: 55px;
+  border-radius: 8px;
+}
+
+.menu {
+  display: none;
+  position: absolute;
+  top: 70px;
+  right: 20px;
+  background-color: #ffd6e8;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 15px 20px;
+}
+
+.menu ul li {
+  margin: 10px 0;
+}
+
+.menu ul li a {
+  text-decoration: none;
+  color: #ff3385;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.menu ul li a:hover {
+  color: #cc0066;
+}
+
+.menu.active {
+  display: block;
+}
+
+.social-container {
+  display: flex;
+  gap: 40px;
+}
+
+.social img {
+  width: 50px;
+  height: 30px;
+  padding: 15px;
+  background: rgb(255, 220, 245);
+
+}
+
+
+.social:hover img{
+  cursor: crosshair;
+  width: 90px;
+  opacity: 3;
+  filter: contrast(120%);
+}
+
+.footer-simple {
+    background-color: #ffd8e3; 
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 25px 20px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin-top: 40px;
+    line-height: 1.4;
+}
